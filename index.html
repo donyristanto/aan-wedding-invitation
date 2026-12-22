@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fff0df" />
+    <meta name="description" content="Undangan pernikahan bernuansa Jawa." />
+    <title>Undangan Pernikahan</title>
+    <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <aside class="music" aria-label="Musik undangan" hidden>
+      <audio id="wedding-audio" preload="none" loop></audio>
+      <div class="music__info" id="music-status" role="status" aria-atomic="true">
+        <strong></strong>
+        <span></span>
+      </div>
+      <button type="button" aria-controls="wedding-audio" aria-describedby="music-status">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+          <path class="music__play" d="M6 3.8a1 1 0 0 1 1.52-.86l14 8.2a1 1 0 0 1 0 1.72l-14 8.2A1 1 0 0 1 6 20.2Z"/>
+          <path class="music__pause" d="M5 4h5v16H5zM14 4h5v16h-5z"/>
+        </svg>
+        <span class="music__action" aria-hidden="true"></span>
+      </button>
+    </aside>
+
+    <main>
+      <section class="cover" id="cover" aria-labelledby="cover-title">
+        <div class="cover__garden" aria-hidden="true">
+          <div data-art="left"></div>
+          <div data-art="right"></div>
+        </div>
+        <div class="cover__petals" aria-hidden="true"></div>
+        <div class="cover__card">
+          <div class="cover__crest" aria-hidden="true"></div>
+          <h1 class="cover__title" id="cover-title">Undangan Pernikahan</h1>
+          <p class="cover__names">
+            <span id="groom"></span>
+            <span class="couple-divider">&amp;</span>
+            <span id="bride"></span>
+          </p>
+          <button class="cover__button" id="open-invitation" type="button" aria-controls="invitation-content">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+              <rect x="2" y="5" width="20" height="14" rx="2"/>
+              <path d="m3 6 9 7 9-7M3 18l6-7m12 7-6-7"/>
+            </svg>
+            Buka Undangan
+          </button>
+          <div class="cover__corners" aria-hidden="true"></div>
+        </div>
+        <div class="cover__flight" aria-hidden="true"></div>
+      </section>
+
+      <section
+        class="invitation-content"
+        id="invitation-content"
+        tabindex="-1"
+        inert
+        aria-label="Konten undangan"
+      >
+        <div class="canopy" data-art="top" aria-hidden="true"></div>
+        <div class="scene" data-art="scene" aria-hidden="true"></div>
+        <div class="opening">
+          <p class="monogram" aria-hidden="true">AAN</p>
+          <h2>Assalamu’alaikum warahmatullahi wabarakatuh</h2>
+          <p class="opening__message">
+            Dengan penuh rasa syukur, kami mengundang Bapak, Ibu, dan Saudara
+            untuk hadir dan berbagi kebahagiaan di hari pernikahan kami.
+          </p>
+        </div>
+        <a class="invitation-link profiles-link" href="#mempelai">
+          Kedua Mempelai
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="m3 6 5 5 5-5"/>
+          </svg>
+        </a>
+      </section>
+
+      <section class="profiles" id="mempelai" aria-labelledby="profiles-title" tabindex="-1" hidden>
+        <div class="profiles__paper">
+          <h2 class="section-title" id="profiles-title" data-reveal>Kedua Mempelai</h2>
+          <div class="profiles__pair">
+            <article class="profile" id="profile-groom" data-reveal>
+              <img class="portrait" alt="Ilustrasi mempelai pria" width="300" height="400"/>
+              <p class="profile__label">Mempelai Pria</p>
+              <h3></h3>
+              <p class="profile__family" hidden></p>
+            </article>
+            <span class="profiles__divider" aria-hidden="true">&amp;</span>
+            <article class="profile" id="profile-bride" data-reveal>
+              <img class="portrait" alt="Ilustrasi mempelai wanita" width="300" height="400"/>
+              <p class="profile__label">Mempelai Wanita</p>
+              <h3></h3>
+              <p class="profile__family" hidden></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="event" id="acara" aria-labelledby="event-title" hidden>
+        <img class="event__art" src="/wayang.webp" width="1536" height="1024" alt="" loading="lazy" data-reveal/>
+        <div class="event__details" data-reveal>
+          <h2 class="section-title" id="event-title">Akad Nikah <span>&amp;</span> Resepsi</h2>
+          <p class="event__date">Tanggal dan waktu menyusul.</p>
+          <p><time id="event-time" hidden></time></p>
+          <div class="event__times" hidden>
+            <div>
+              <h3>Akad Nikah</h3>
+              <p id="akad-time">Jam menyusul</p>
+            </div>
+            <div>
+              <h3>Resepsi</h3>
+              <p id="reception-time">Jam menyusul</p>
+            </div>
+          </div>
+          <div class="venue">
+            <h3></h3>
+            <p></p>
+            <a class="invitation-link venue__link" target="_blank" rel="noopener noreferrer" aria-label="Lihat Lokasi di Google Maps (tab baru)">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21">
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              Lihat Lokasi
+            </a>
+          </div>
+        </div>
+        <div class="countdown">
+          <p role="status">Hitung mundur dimulai setelah tanggal dan waktu ditetapkan.</p>
+          <div class="countdown__clock" role="timer" aria-label="Menuju hari pernikahan" hidden>
+            <span><b></b>Hari</span>
+            <span><b></b>Jam</span>
+            <span><b></b>Menit</span>
+            <span><b></b>Detik</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="story" id="cerita" aria-labelledby="story-title" hidden>
+        <div class="story__text" data-reveal>
+          <h2 class="section-title" id="story-title">Cerita Kami</h2>
+          <p>
+            Kami pertama kali bertemu di kelas&nbsp;10 SMK. Kami mulai dekat di kelas&nbsp;11,
+            lalu memutuskan untuk menjalin hubungan saat kelas&nbsp;12.
+          </p>
+          <p>
+            Kini, tiga setengah tahun setelah lulus SMK, kami ingin melangkah
+            bersama ke jenjang pernikahan.
+          </p>
+        </div>
+      </section>
+
+      <section class="gallery" id="galeri" aria-labelledby="gallery-title" hidden>
+        <h2 class="section-title" id="gallery-title" data-reveal>Galeri Kami</h2>
+        <p class="gallery__note" hidden></p>
+        <ul class="gallery__photos" id="foto" aria-labelledby="gallery-title" data-reveal></ul>
+        <div class="gallery__controls">
+          <button type="button" aria-label="Foto sebelumnya" aria-controls="foto">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg>
+          </button>
+          <span aria-live="polite" aria-atomic="true"></span>
+          <button type="button" aria-label="Foto berikutnya" aria-controls="foto">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <section class="rsvp" id="rsvp" aria-labelledby="rsvp-title" tabindex="-1" hidden>
+        <div class="rsvp__inner" data-reveal>
+          <h2 class="section-title" id="rsvp-title">Konfirmasi Kehadiran</h2>
+          <p class="guest-note" id="rsvp-note">
+            Nama dan jawaban Anda hanya tersimpan di browser pada perangkat ini
+            dan tidak dikirim secara online.
+          </p>
+          <form id="rsvp-form" aria-labelledby="rsvp-title" aria-describedby="rsvp-note" autocomplete="off">
+            <label>
+              <span id="rsvp-name-label"></span>
+              <input id="rsvp-name" type="text" required maxlength="80"/>
+            </label>
+            <label>
+              <span id="attendance-label"></span>
+              <select id="attendance" required></select>
+            </label>
+            <button class="invitation-link" type="submit">Simpan RSVP</button>
+            <p class="guest-result" role="status"></p>
+          </form>
+          <details class="rsvp-demo">
+            <summary>
+              Daftar RSVP · Demo pemilik
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="m3 6 5 5 5-5"/>
+              </svg>
+            </summary>
+            <div class="rsvp-demo__paper">
+              <p>Ini hanya simulasi. Siapa pun yang membuka undangan di browser ini dapat melihat daftar berikut.</p>
+              <p class="rsvp-demo__status" role="status"></p>
+              <table aria-label="Daftar RSVP lokal" hidden>
+                <thead>
+                  <tr><th scope="col">Nama</th><th scope="col">Kehadiran</th></tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="guestbook" id="ucapan" aria-labelledby="guestbook-title" hidden>
+        <div class="guestbook__paper">
+          <h2 class="section-title" id="guestbook-title" data-reveal>Buku Ucapan</h2>
+          <p class="guest-note" id="guestbook-note">
+            Ucapan hanya tersimpan di browser ini. Data tidak ikut pindah ke perangkat lain
+            dan akan hilang jika data situs dihapus.
+          </p>
+          <div class="guestbook__body">
+            <div data-reveal>
+              <form id="wish-form" aria-labelledby="guestbook-title" aria-describedby="guestbook-note wish-warning" autocomplete="off">
+                <label>
+                  Nama
+                  <input id="wish-name" type="text" placeholder="Nama Anda" required maxlength="80"/>
+                </label>
+                <label>
+                  Ucapan
+                  <textarea id="wish-message" rows="4" required maxlength="600" placeholder="Tulis doa dan harapan untuk kedua mempelai"></textarea>
+                </label>
+                <button class="invitation-link" type="submit">Simpan Ucapan</button>
+                <p class="guest-result" role="status"></p>
+              </form>
+              <details class="writer" hidden>
+                <summary>Kode penulis</summary>
+                <p id="writer-info"></p>
+                <button id="new-writer" type="button">Ganti ke penulis baru</button>
+                <form id="writer-form" autocomplete="off">
+                  <label>Kode penulis sebelumnya
+                    <input id="writer-code" type="text" maxlength="8" placeholder="8 karakter" spellcheck="false" required/>
+                  </label>
+                  <button class="invitation-link" type="submit">Gunakan</button>
+                </form>
+              </details>
+            </div>
+            <div class="wish-index" data-reveal>
+              <h3 id="wish-index-title">Daftar Pengirim</h3>
+              <div class="wish-modes" role="group" aria-label="Tampilan buku ucapan">
+                <button type="button" aria-pressed="true">Tamu</button>
+                <button type="button" aria-pressed="false">Demo pemilik</button>
+              </div>
+              <p id="wish-hint" role="status"></p>
+              <ul class="wishes" aria-labelledby="wish-index-title"></ul>
+              <template id="wish-row">
+                <li>
+                  <button type="button" aria-expanded="false">
+                    <span></span>
+                    <small>Anda</small>
+                    <svg class="wish-lock" aria-label="Terkunci" role="img" viewBox="0 0 24 24">
+                      <rect x="5" y="10" width="14" height="11" rx="2"/>
+                      <path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/>
+                    </svg>
+                    <svg class="wish-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg>
+                  </button>
+                </li>
+              </template>
+            </div>
+          </div>
+          <p class="wish-warning" id="wish-warning">
+            Akses penulis dan pemilik hanya simulasi di browser. Siapa pun bisa membuka demo pemilik.
+            Fitur ini tidak aman untuk data pribadi.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" hidden>
+      <section class="closing" id="penutup" aria-labelledby="closing-title">
+        <div data-art="left" aria-hidden="true"></div>
+        <div data-art="right" aria-hidden="true"></div>
+        <div class="closing__content" data-reveal>
+          <h2 class="section-title" id="closing-title">Terima Kasih</h2>
+          <p class="closing__message">
+            Doa dan restu Bapak, Ibu, dan Saudara sangat berarti bagi kami.
+            Kami berharap dapat menyambut Anda dan berbagi kebahagiaan di hari pernikahan kami.
+          </p>
+          <p class="closing__names">
+            <span id="closing-groom"></span>
+            <span class="couple-divider">&amp;</span>
+            <span id="closing-bride"></span>
+          </p>
+          <a class="invitation-link" href="#rsvp">Konfirmasi Kehadiran</a>
+        </div>
+      </section>
+      <div class="footer__bar">
+        <span class="monogram" aria-hidden="true">AAN</span>
+        <a class="invitation-link" href="#invitation-content">
+          Kembali ke Atas
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <path d="M12 21V4M4 12l8-8 8 8"/>
+          </svg>
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>

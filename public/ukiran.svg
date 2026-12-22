@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#ac732f" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <g id="vine">
+      <path d="M4 4C40 4 62 5 61 28C60 47 33 44 37 28C40 16 54 22 51 29Q49 35 45 31" stroke-width="1.6"/>
+      <path d="M14 4C36 9 49 53 86 23C107 7 107 24 121 12M41 4C73 4 66 27 79 20C86 16 79 10 76 15" stroke-width="1.35"/>
+      <path d="M27 9Q38 22 41 14Q31 12 27 9M35 10Q51 9 55 19Q45 20 35 10M50 46Q68 40 79 46Q64 45 60 51Q59 47 50 46M56 4C68 6 69 17 72 17Q69 9 82 5Q71 6 70 10Q64 4 56 4M81 25Q92 23 92 10Q85 15 81 25M98 11Q104 4 118 6Q113 11 98 11" fill="#c29146" stroke-width=".65"/>
+      <path d="M62 35Q69 21 83 27Q74 35 62 35M90 28Q99 17 110 22Q101 30 90 28" fill="#77212b" stroke-width=".8"/>
+      <g fill="#ac732f" stroke="none">
+        <circle cx="47" cy="29" r="2"/><circle cx="74" cy="37" r="2"/><circle cx="81" cy="35" r="1.4"/><circle cx="86" cy="32" r="1"/>
+        <path d="m120 7 3-4 3 4-3 3Z"/>
+      </g>
+    </g>
+  </defs>
+  <use href="#vine"/>
+  <use href="#vine" transform="matrix(0 1 1 0 0 0)"/>
+  <path d="M5 5Q24 7 34 34Q7 24 5 5Z" fill="#77212b"/>
+  <path d="M5 5Q26 9 25 25Q9 26 5 5Z" fill="#d4aa5d"/>
+  <path d="M7 7Q20 10 20 20Q10 20 7 7Z" fill="#77212b"/>
+  <path d="M34 34Q43 56 60 60Q56 43 34 34Z" fill="#b9853a"/>
+  <path d="m42 42 13 13" stroke="#ffefc6"/>
+</svg>
